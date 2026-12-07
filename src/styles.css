@@ -2343,13 +2343,22 @@ footer {
   }
   .product-info h3 {
     font-size: 16px;
-    min-height: 40px;
+    min-height: 60px;
+    line-height: 1.25;
   }
   .product-info {
     padding-top: 12px;
   }
+  .product-info > span {
+    display: block;
+    min-height: 26px;
+    line-height: 1.35;
+  }
+  .product-info .unit {
+    min-height: 17px;
+  }
   .product-buy {
-    align-items: flex-end;
+    align-items: center;
   }
   .product-buy button {
     width: 34px;
