@@ -1,0 +1,4 @@
+- Disconnect Shopify from the project and build the dynamic store without Shopify.
+- Create a premium Indian fruit-gifting storefront with real catalog, product, cart, and order data.
+- Add store-management pages, customer enquiries, policies, and responsive navigation.
+- Verify the storefront, catalog loading, cart, and checkout/order flow in the preview.
